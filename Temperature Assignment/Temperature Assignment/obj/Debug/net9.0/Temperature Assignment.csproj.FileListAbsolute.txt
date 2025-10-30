@@ -1,0 +1,14 @@
+C:\Users\Al Habib Trade\OneDrive\Desktop\Temperature Assignment\Temperature Assignment\Temperature Assignment\bin\Debug\net9.0\Temperature Assignment.exe
+C:\Users\Al Habib Trade\OneDrive\Desktop\Temperature Assignment\Temperature Assignment\Temperature Assignment\bin\Debug\net9.0\Temperature Assignment.deps.json
+C:\Users\Al Habib Trade\OneDrive\Desktop\Temperature Assignment\Temperature Assignment\Temperature Assignment\bin\Debug\net9.0\Temperature Assignment.runtimeconfig.json
+C:\Users\Al Habib Trade\OneDrive\Desktop\Temperature Assignment\Temperature Assignment\Temperature Assignment\bin\Debug\net9.0\Temperature Assignment.dll
+C:\Users\Al Habib Trade\OneDrive\Desktop\Temperature Assignment\Temperature Assignment\Temperature Assignment\bin\Debug\net9.0\Temperature Assignment.pdb
+C:\Users\Al Habib Trade\OneDrive\Desktop\Temperature Assignment\Temperature Assignment\Temperature Assignment\obj\Debug\net9.0\Temperature Assignment.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Al Habib Trade\OneDrive\Desktop\Temperature Assignment\Temperature Assignment\Temperature Assignment\obj\Debug\net9.0\Temperature Assignment.AssemblyInfoInputs.cache
+C:\Users\Al Habib Trade\OneDrive\Desktop\Temperature Assignment\Temperature Assignment\Temperature Assignment\obj\Debug\net9.0\Temperature Assignment.AssemblyInfo.cs
+C:\Users\Al Habib Trade\OneDrive\Desktop\Temperature Assignment\Temperature Assignment\Temperature Assignment\obj\Debug\net9.0\Temperature Assignment.csproj.CoreCompileInputs.cache
+C:\Users\Al Habib Trade\OneDrive\Desktop\Temperature Assignment\Temperature Assignment\Temperature Assignment\obj\Debug\net9.0\Temperature Assignment.dll
+C:\Users\Al Habib Trade\OneDrive\Desktop\Temperature Assignment\Temperature Assignment\Temperature Assignment\obj\Debug\net9.0\refint\Temperature Assignment.dll
+C:\Users\Al Habib Trade\OneDrive\Desktop\Temperature Assignment\Temperature Assignment\Temperature Assignment\obj\Debug\net9.0\Temperature Assignment.pdb
+C:\Users\Al Habib Trade\OneDrive\Desktop\Temperature Assignment\Temperature Assignment\Temperature Assignment\obj\Debug\net9.0\Temperature Assignment.genruntimeconfig.cache
+C:\Users\Al Habib Trade\OneDrive\Desktop\Temperature Assignment\Temperature Assignment\Temperature Assignment\obj\Debug\net9.0\ref\Temperature Assignment.dll
